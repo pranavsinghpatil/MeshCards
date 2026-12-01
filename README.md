@@ -1,6 +1,6 @@
-# 🎴 MeshCards
+# MeshCards
 
-> **AI-Powered Flashcard Generator** - Transform any content into Anki-ready flashcards instantly
+> Generate Anki-ready flashcards from any content — text, PDFs, or images — using Gemini.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.11+-green.svg)](https://www.python.org/)
@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 ### AI-Powered Generation
 - **Multiple AI Models**: Gemini 3 Pro, Gemini 3 Flash, Gemini 2.5 Series (Pro/Flash/Lite)
@@ -107,7 +107,7 @@
     ```
 ---
 
-## 📖 Usage
+## Usage
 
 ### Basic Workflow
 
@@ -189,7 +189,7 @@ MeshCards/
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
